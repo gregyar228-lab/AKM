@@ -1,0 +1,48 @@
+AKM_Forge_1.20/
+│
+├── .github/
+│   └── workflows/
+│       └── build.yml
+│           GitHub Actions: собирает мод и загружает JAR как Artifact.
+│
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── dev/andriy/akm/
+│       │       ├── AKMMod.java
+│       │       │   Главный класс мода; подключает регистрацию предметов.
+│       │       ├── client/
+│       │       │   └── CreativeTabEvents.java
+│       │       │       Добавляет АКМ в существующую вкладку Combat.
+│       │       ├── item/
+│       │       │   └── AKMItem.java
+│       │       │       Стрельба, проверка попадания, урон, звук и частицы.
+│       │       └── registry/
+│       │           └── ModItems.java
+│       │               Регистрация предмета akm:akm.
+│       │
+│       └── resources/
+│           ├── META-INF/
+│           │   └── mods.toml
+│           │       Метаданные мода и требования к версиям Minecraft/Forge.
+│           ├── assets/akm/
+│           │   ├── lang/
+│           │   │   ├── en_us.json
+│           │   │   └── ru_ru.json
+│           │   ├── models/item/
+│           │   │   └── akm.json
+│           │   └── textures/item/
+│           │       └── akm.png
+│           └── pack.mcmeta
+│               Формат ресурсов Minecraft 1.20.0.
+│
+├── build.gradle
+│   Настройки ForgeGradle, зависимость Forge 1.20.0-46.0.14 и сборка JAR.
+├── gradle.properties
+│   Параметры Gradle.
+├── settings.gradle
+│   Репозитории плагинов и имя проекта.
+├── README.md
+│   Инструкция по сборке и установке.
+└── PROJECT_STRUCTURE.txt
+    Эта схема.

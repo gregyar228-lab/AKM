@@ -1,0 +1,6 @@
+{
+  "item.akm.akm": "АКМ",
+  "tooltip.akm.damage": "Урон: 7 единиц (3,5 сердца)",
+  "tooltip.akm.range": "Дальность: 60 блоков",
+  "tooltip.akm.fire_mode": "Автоматический огонь: удерживай ПКМ"
+}
